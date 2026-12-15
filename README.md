@@ -12,7 +12,7 @@
 | :--- | :--- |
 | Akmal Surya Basuni | 26031554024 |
 | Shahana Aqila | 26031554131 |
-| Azzahra Oktarellia Rahma | 26031554147 |
+| Azzahra Shalfalia Putri | 26031554147 |
 
 ---
 
