@@ -1,0 +1,41 @@
+{
+  "waktu": "2026-12-04T20:48:03",
+  "sidik": "25a73b64c02b",
+  "hipotesis": {
+    "W1-V2": {
+      "prediksi": "lebih cepat",
+      "speedup_4_worker": 3.6,
+      "alasan": "Saat thread menunggu respons I/O jaringan, GIL dilepas sehingga thread lain bisa mengirim permintaan bersamaan."
+    },
+    "W1-V3": {
+      "prediksi": "lebih cepat",
+      "speedup_4_worker": 3.2,
+      "alasan": "Setiap process berjalan paralel di OS, namun ada overhead pembuatan process (spawn) dan komunikasi antarprocess."
+    },
+    "W1-V4": {
+      "prediksi": "lebih cepat",
+      "speedup_4_worker": 3.8,
+      "alasan": "Event loop satu thread menangani banyak koneksi I/O non-blocking secara bersamaan dengan overhead sangat kecil."
+    },
+    "W2-V2": {
+      "prediksi": "sama",
+      "speedup_4_worker": 0.95,
+      "alasan": "Tugas CPU-bound terikat oleh GIL sehingga thread tetap berjalan bergantian di 1 core dan ada sedikit overhead context switch."
+    },
+    "W2-V3": {
+      "prediksi": "lebih cepat",
+      "speedup_4_worker": 3.4,
+      "alasan": "Setiap process punya interpreter dan GIL sendiri sehingga 4 worker bisa menghitung paralel di 4 core CPU berbeda (dikurangi biaya spawn)."
+    },
+    "W2-V4a": {
+      "prediksi": "sama",
+      "speedup_4_worker": 1.0,
+      "alasan": "Coroutine berjalan pada satu thread dan fungsi olah gambar bersifat sinkron tanpa jeda await I/O sehingga dieksekusi berurutan."
+    },
+    "W2-V4b": {
+      "prediksi": "lebih cepat",
+      "speedup_4_worker": 3.3,
+      "alasan": "run_in_executor menyerahkan komputasi CPU-bound ke ProcessPoolExecutor sehingga tetap bisa paralel di banyak core CPU."
+    }
+  }
+}

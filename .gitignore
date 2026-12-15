@@ -1,0 +1,17 @@
+# Virtual environments
+.venv/
+.venv_linux/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# File sementara, draf, & arsip lokal
+output/
+laporan/
+**/referensi_*.json

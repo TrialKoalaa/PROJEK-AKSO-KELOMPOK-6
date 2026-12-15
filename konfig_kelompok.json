@@ -1,0 +1,53 @@
+{
+  "kelompok": 6,
+  "anggota": [
+    [
+      "Akmal Surya Basuni",
+      "26031554024"
+    ],
+    [
+      "Shahana Aqila",
+      "26031554131"
+    ],
+    [
+      "Azzahra Shalfalia Putri",
+      "26031554147"
+    ]
+  ],
+  "konfig": {
+    "seed": 6042,
+    "n_file": 300,
+    "delay_ms": [
+      40,
+      140
+    ],
+    "ukuran_kb": [
+      20,
+      120
+    ],
+    "n_gambar": 300,
+    "sisi_gambar": 128,
+    "ambang": 128,
+    "worker": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64
+    ],
+    "ulangan": 5,
+    "metode_start": "spawn",
+    "mode_uji_cepat": false
+  },
+  "konfig_id": "f0addc14",
+  "spek": {
+    "python": "3.14.4",
+    "os": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+    "cpu_logis": 12,
+    "cpu_fisik": 6,
+    "ram_gb": 8.2,
+    "gil_aktif": true
+  }
+}
